@@ -1,3 +1,14 @@
+---
+title: SentimentFlow
+emoji: 🐦
+colorFrom: blue
+colorTo: green
+sdk: streamlit
+sdk_version: "1.41.0"
+app_file: app.py
+pinned: false
+---
+
 # SentimentFlow: Twitter Sentiment Analysis for Apple & Google Products
 
 ## Overview
